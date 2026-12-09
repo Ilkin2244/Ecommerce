@@ -1,0 +1,22 @@
+server:
+  port: 9090
+spring:
+  application:
+    name: ecommerce
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ecomerce
+    username: postgres
+    passwood: 123456
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+      show-sql: true
+
+
+
+
+
+          
+
